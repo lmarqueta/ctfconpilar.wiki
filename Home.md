@@ -7,3 +7,4 @@ Al final me dio rabia no poder dedicar un rato a los retos que me faltaban, pero
 * [Alemania - Antiguo pendrive infectado](https://github.com/lmarqueta/ctfconpilar/wiki/Alemania---Antiguo-pendrive-infectado)
 * [Australia (Está en el ONE R3, pero no sabemos el qué)](https://github.com/lmarqueta/ctfconpilar/wiki/Australia---(Est%C3%A1-en-el-ONE-R3,-pero-no-sabemos-el-qu%C3%A9))
 * [Brasil - Código sin sentido](https://github.com/lmarqueta/ctfconpilar/wiki/Brasil---El-c%C3%B3digo-sin-sentido)
+* [Rumania - Descubriendo al traidor](https://github.com/lmarqueta/ctfconpilar/wiki/Rumania.-Descubriendo-al-traidor)
