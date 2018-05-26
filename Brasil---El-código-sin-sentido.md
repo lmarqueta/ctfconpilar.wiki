@@ -49,32 +49,7 @@ Así que, en lugar de ceros y unos, se trataba de convertir la cadena en "blanco
 
 que daría este resultado:
 
-    root@kali:~/ctf/BR# cat qr |awk '{printf "    "; print}'
-    ██████ █     ████ ███████
-    █  ███ ████  █  █ █     █
-    █ ██    ██  █████ █ ███ █
-    █████ ██       ██ █ ███ █
-    █ █ ███████ █ ███ █ ███ █
-     █ ██   █  ██     █     █
-    ███ █ █ █ ██   ██ ███████
-       ██   █ ███  ██
-      █ ██████   ██  ██  ███
-    █   ███ ███  █████ █ █ █
-    ██ ███ █ █  ████  █ █  █
-     █ █ █  █      ███ █████
-    ███ █████ █ █ ███ █    ██
-    █   █ █    ██   █  █ █ ██
-    ██ █  █  ███  █ ███ █  █
-     █   █ █   ██ █ █    █ █
-     █ █ █ █     █ ████ █████
-            █    ███
-    ███████ █ █ █ █ █ ███████
-    █     █  ██ ██ ██ █     █
-    █ ███ █ █ █    █  █ ███ █
-    █ ███ █   ███ ███ █ ███ █
-    █ ███ █ █ █ █     █ ███ █
-    █     █  ██   █ █ █     █
-    ███████ █   █ █   ███████
+![](https://i.imgur.com/iIOXF0k.png)
 
 Contra todo pronóstico, apunto la cámara del móvil a ese engrendro y me da un resultado: `xploitz.net` ¿Cómo? ¿Vamos a _hackear un Facebook en menos de cinco minutos_? :D Afortunadamente no hace falta, ahora es cuando entran en juegos los id's del principio. Se trata de ir probando en la magnífica web encontrada hasta que encontramos las credenciales buscadas:
 
