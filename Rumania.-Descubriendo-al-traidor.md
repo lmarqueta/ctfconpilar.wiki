@@ -1,4 +1,4 @@
-# Rumania - Descubriendo al traidor
+# Rumania. Descubriendo al traidor
 
 > Hemos descubierto a un traidor en la organización que se dedica a enviar información sobre las pruebas del reto por correo a sus amiguitos los "juakers". No sabemos quién es (todavía) pero sabemos que utiliza ordenadores indistintamente para enviar las banderas de las pruebas. Lo único que sabemos seguro es que la empresa de correo está en la calle Chile. ¿Puedes ayudarnos con la contraseña de la cuenta de correo que utiliza el traidor para comprobar si ha enviado las soluciones a sus amigos?
 
